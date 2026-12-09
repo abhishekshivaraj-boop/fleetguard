@@ -1,0 +1,13 @@
+[
+  {
+    "id": "6070a9dc-bb15-4329-bb21-16909c66e8bb",
+    "userId": "f8c69ef6-bad9-422e-bf97-c8b9285a0d59",
+    "name": "John Doe",
+    "email": "john1796810128346@test.com",
+    "licenseNumber": "DL123",
+    "licenseExpiry": "2027-01-10",
+    "truckId": "bc88b2d9-bd7d-40e8-b02e-353d7ada21cc",
+    "status": "active",
+    "createdAt": "2026-12-09T09:55:29.234Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ac9de234-8255-48c0-9a39-40d9732af8eb",
+    "name": "Admin",
+    "email": "admin@eldhub.com",
+    "passwordHash": "$2b$12$E1xHor8YOsszmXAHCjCNyu06lfwGNeY5PJaevz8Virb3/xO9.cL1i",
+    "role": "admin",
+    "createdAt": "2026-12-07T04:13:33.436Z"
+  },
+  {
+    "id": "f8c69ef6-bad9-422e-bf97-c8b9285a0d59",
+    "name": "John Doe",
+    "email": "john1796810128346@test.com",
+    "passwordHash": "$2b$12$G/ZAuQAMeBE1Izf8pztr8uDVizW20mZSkOSNqLR7ZOisaOh5TR3P6",
+    "role": "driver",
+    "createdAt": "2026-12-09T09:55:29.232Z"
+  }
+]
