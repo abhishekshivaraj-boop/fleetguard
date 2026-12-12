@@ -6,5 +6,29 @@
     "start": "2026-12-09T09:55:30.176Z",
     "end": null,
     "createdAt": "2026-12-09T09:55:30.178Z"
+  },
+  {
+    "id": "8c57a87c-792c-4ae0-ab19-062b630eacbe",
+    "driverId": "c3f83063-b4b6-4647-99fe-a96c0300cc5f",
+    "status": "SB",
+    "start": "2026-12-11T11:49:58.585Z",
+    "end": null,
+    "createdAt": "2026-12-11T11:49:58.586Z"
+  },
+  {
+    "id": "969ca813-e468-494d-a90c-3be1d674d7a7",
+    "driverId": "c3f83063-b4b6-4647-99fe-a96c0300cc5f",
+    "status": "D",
+    "start": "2026-12-11T11:50:00.466Z",
+    "end": null,
+    "createdAt": "2026-12-11T11:50:00.467Z"
+  },
+  {
+    "id": "8f1898b4-0046-4e98-b845-226a6808f8e7",
+    "driverId": "c3f83063-b4b6-4647-99fe-a96c0300cc5f",
+    "status": "ON",
+    "start": "2026-12-11T11:50:01.717Z",
+    "end": null,
+    "createdAt": "2026-12-11T11:50:01.719Z"
   }
 ]

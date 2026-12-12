@@ -9,5 +9,14 @@
     "truckId": "bc88b2d9-bd7d-40e8-b02e-353d7ada21cc",
     "status": "active",
     "createdAt": "2026-12-09T09:55:29.234Z"
+  },
+  {
+    "id": "c3f83063-b4b6-4647-99fe-a96c0300cc5f",
+    "userId": "3b1b4d22-0fe7-4e70-bde5-4f91b8a8e7bc",
+    "name": "Abhishek",
+    "email": "abhishek.shivaraj@campusuvce.in",
+    "status": "active",
+    "truckId": null,
+    "createdAt": "2026-12-11T11:49:48.023Z"
   }
 ]

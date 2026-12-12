@@ -1,6 +1,7 @@
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const User = require("../models/User");
+const { Driver } = require("./driverController");
 
 const safeUser = ({ passwordHash, ...rest }) => rest;
 
@@ -27,8 +28,10 @@ exports.register = async (req, res, next) => {
     const passwordHash = await bcrypt.hash(password, 12);
     const user = User.create({ name, email: normalized, passwordHash, role: "driver" });
     sendToken(res, user, 201);
-  } catch (err) {
-    next(err);
+    Driver.create({ userId: user.id, name, email: normalized, status: "active", truckId: null });
+  } 
+  catch (err) {
+   next(err);
   }
 };
 

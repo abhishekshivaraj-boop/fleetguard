@@ -6,7 +6,7 @@ export const metadata = { title: "ELD Hub", description: "Driver compliance & HO
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-     <body className="bg-slate-50 text-slate-900"><AuthProvider>{children}</AuthProvider></body>
+      <body><AuthProvider>{children}</AuthProvider></body>
     </html>
   );
 }

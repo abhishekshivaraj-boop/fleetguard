@@ -14,5 +14,13 @@
     "passwordHash": "$2b$12$G/ZAuQAMeBE1Izf8pztr8uDVizW20mZSkOSNqLR7ZOisaOh5TR3P6",
     "role": "driver",
     "createdAt": "2026-12-09T09:55:29.232Z"
+  },
+  {
+    "id": "3b1b4d22-0fe7-4e70-bde5-4f91b8a8e7bc",
+    "name": "Abhishek",
+    "email": "abhishek.shivaraj@campusuvce.in",
+    "passwordHash": "$2b$12$1G2MWKNcHHy8bMsz1FuIV.hBCP/vR0iyMzHgdGgz4PxX8VSrTPy.e",
+    "role": "driver",
+    "createdAt": "2026-12-11T11:49:48.010Z"
   }
 ]
